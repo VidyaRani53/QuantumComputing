@@ -1,0 +1,67 @@
+2026-01-09 11:58:09.729899: Process Video: Starting
+2026-01-09 11:58:09.763665: Process Video: Temp dir created at C:\Users\SYAM\AppData\Local\Temp\tmp0v5lre75
+2026-01-09 11:58:09.787932: Process Video: Extracting audio...
+2026-01-09 11:58:10.006835: Process Video: Audio extracted to C:\Users\SYAM\AppData\Local\Temp\tmp0v5lre75\extracted_audio.wav
+2026-01-09 11:58:10.009109: Process Video: Analyzing facial emotions...
+2026-01-09 12:03:27.279216: Process Video: Starting
+2026-01-09 12:03:27.283278: Process Video: Temp dir created at C:\Users\SYAM\AppData\Local\Temp\tmpjf8tk384
+2026-01-09 12:03:27.285343: Process Video: Extracting audio...
+2026-01-09 12:03:27.443389: Process Video: Audio extracted to C:\Users\SYAM\AppData\Local\Temp\tmpjf8tk384\extracted_audio.wav
+2026-01-09 12:03:27.444888: Process Video: Facial analysis disabled by user request.
+2026-01-09 12:03:27.446292: Process Video: Facial analysis complete (Placeholder).
+2026-01-23 16:31:27.837820: Process Video: Starting
+2026-01-23 16:31:27.904338: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmp3qha_rry
+2026-01-23 16:31:27.906417: Process Video: Extracting audio...
+2026-01-23 16:31:27.972886: Process Video: Error - FFmpeg not found. Please install FFmpeg and add to PATH
+2026-01-23 16:31:42.156548: Process Video: Starting
+2026-01-23 16:31:42.160193: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmpeo4xu6qt
+2026-01-23 16:31:42.161203: Process Video: Extracting audio...
+2026-01-23 16:31:42.195467: Process Video: Error - FFmpeg not found. Please install FFmpeg and add to PATH
+2026-01-23 16:32:06.619938: Process Video: Starting
+2026-01-23 16:32:06.622096: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmp_t7ws0lq
+2026-01-23 16:32:06.622819: Process Video: Extracting audio...
+2026-01-23 16:32:06.672881: Process Video: Error - FFmpeg not found. Please install FFmpeg and add to PATH
+2026-01-23 16:32:22.741449: Process Video: Starting
+2026-01-23 16:32:22.744979: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmphdbb9j8z
+2026-01-23 16:32:22.745978: Process Video: Extracting audio...
+2026-01-23 16:32:22.781164: Process Video: Error - FFmpeg not found. Please install FFmpeg and add to PATH
+2026-01-23 16:35:39.197864: Process Video: Starting
+2026-01-23 16:35:39.211085: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmpncg0zvs8
+2026-01-23 16:35:39.211085: Process Video: Extracting audio...
+2026-01-23 16:35:39.259696: Process Video: Error - FFmpeg not found. Please install FFmpeg and add to PATH
+2026-01-23 17:05:41.281151: Process Video: Starting
+2026-01-23 17:05:41.312330: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmp1zw33vqn
+2026-01-23 17:05:41.314370: Process Video: Extracting audio...
+2026-01-23 17:05:41.348299: Process Video: Error - FFmpeg not found. Please install FFmpeg and add to PATH
+2026-01-23 17:13:47.264274: Process Video: Starting
+2026-01-23 17:13:47.320339: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmp757fqa5j
+2026-01-23 17:13:47.321986: Process Video: Extracting audio...
+2026-01-23 17:13:47.384749: Process Video: Error - FFmpeg not found. Please install FFmpeg and add to PATH
+2026-01-23 17:14:00.173482: Process Video: Starting
+2026-01-23 17:14:00.176792: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmp1medndlq
+2026-01-23 17:14:00.178078: Process Video: Extracting audio...
+2026-01-23 17:14:00.199451: Process Video: Error - FFmpeg not found. Please install FFmpeg and add to PATH
+2026-01-23 17:40:51.242137: Process Video: Starting
+2026-01-23 17:40:51.273533: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmp0yx8jxpd
+2026-01-23 17:40:51.274565: Process Video: Extracting audio...
+2026-01-23 17:40:53.954695: Process Video: Audio extracted to C:\Users\vidya\AppData\Local\Temp\tmp0yx8jxpd\extracted_audio.wav
+2026-01-23 17:40:53.955707: Process Video: Facial analysis disabled by user request.
+2026-01-23 17:40:53.956977: Process Video: Facial analysis complete (Placeholder).
+2026-01-23 20:43:56.589136: Process Video: Starting
+2026-01-23 20:43:56.636221: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmpkusf6tg3
+2026-01-23 20:43:56.638780: Process Video: Extracting audio...
+2026-01-23 20:44:01.320193: Process Video: Audio extracted to C:\Users\vidya\AppData\Local\Temp\tmpkusf6tg3\extracted_audio.wav
+2026-01-23 20:44:01.322776: Process Video: Facial analysis disabled by user request.
+2026-01-23 20:44:01.322776: Process Video: Facial analysis complete (Placeholder).
+2026-01-24 13:24:46.756789: Process Video: Starting
+2026-01-24 13:24:46.807151: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmpgpfitppb
+2026-01-24 13:24:46.809438: Process Video: Extracting audio...
+2026-01-24 13:24:49.736424: Process Video: Audio extracted to C:\Users\vidya\AppData\Local\Temp\tmpgpfitppb\extracted_audio.wav
+2026-01-24 13:24:49.738985: Process Video: Facial analysis disabled by user request.
+2026-01-24 13:24:49.739806: Process Video: Facial analysis complete (Placeholder).
+2026-01-24 13:25:51.724804: Process Video: Starting
+2026-01-24 13:25:51.727439: Process Video: Temp dir created at C:\Users\vidya\AppData\Local\Temp\tmp89dl05t8
+2026-01-24 13:25:51.729443: Process Video: Extracting audio...
+2026-01-24 13:25:52.039159: Process Video: Audio extracted to C:\Users\vidya\AppData\Local\Temp\tmp89dl05t8\extracted_audio.wav
+2026-01-24 13:25:52.041186: Process Video: Facial analysis disabled by user request.
+2026-01-24 13:25:52.042186: Process Video: Facial analysis complete (Placeholder).
